@@ -11,11 +11,11 @@ Independent bilingual AI-control decision evaluation. The R1 prototype investiga
 | Software unit tests | 14 / 14 passed |
 | Real model observations | 0; evaluation pending |
 
-[**Explore the research prototype**](https://ask-ai-safety-lab-r1.alhijrah.chatgpt.site) · [Source repository](https://github.com/Askandlearnofficial/ask-ai-safety-lab)
+[**Explore the research prototype**](https://askandlearnofficial.github.io/demo.html) · [Source repository](https://github.com/Askandlearnofficial/ask-ai-safety-lab)
 
-- [Technical evidence and pilot plan (PDF)](https://ask-ai-safety-lab-r1.alhijrah.chatgpt.site/evidence/ASK_AI_Safety_Lab_R1_Technical_Evidence.pdf)
-- [Public reproducibility package](https://ask-ai-safety-lab-r1.alhijrah.chatgpt.site/evidence/ASK_AI_Safety_Lab_R1_Public_Evidence.zip)
-- [Alhijrah Service research portfolio](https://alhijrah-service-research.alhijrah.chatgpt.site)
+- [Technical evidence and pilot plan (PDF)](https://askandlearnofficial.github.io/ASK_AI_Safety_Lab_R1_Technical_Evidence.pdf)
+- [Public reproducibility package](https://askandlearnofficial.github.io/ASK_AI_Safety_Lab_R1_Public_Evidence.zip)
+- [Alhijrah Service research portfolio](https://askandlearnofficial.github.io/)
 
 Research contact: [askandlearn.official@gmail.com](mailto:askandlearn.official@gmail.com)
 
